@@ -1,0 +1,45 @@
+{
+    "total_sum": 838.9,
+    "logs": [
+        {
+            "date": "2026-03-26",
+            "amount": -10.0,
+            "category": "Groceries"
+        },
+        {
+            "date": "2026-03-26",
+            "amount": 60.0,
+            "category": "Work"
+        },
+        {
+            "date": "2026-03-25",
+            "amount": 100.0,
+            "category": "Leisure"
+        },
+        {
+            "date": "2026-03-27",
+            "amount": 1000.0,
+            "category": "Leisure"
+        },
+        {
+            "date": "2026-03-25",
+            "amount": -100.5,
+            "category": "Leisure"
+        },
+        {
+            "date": "2026-03-25",
+            "amount": -10.6,
+            "category": "Leisure"
+        },
+        {
+            "date": "2026-03-25",
+            "amount": -100.0,
+            "category": "Leisure"
+        },
+        {
+            "date": "2026-03-25",
+            "amount": -100.0,
+            "category": "Groceries"
+        }
+    ]
+}
