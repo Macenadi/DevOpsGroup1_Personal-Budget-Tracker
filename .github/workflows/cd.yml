@@ -8,9 +8,8 @@ on:
 jobs:
   build:
     runs-on: windows-latest
-    # ADD THESE THREE LINES:
     permissions:
-      contents: write  # This allows the script to create the release
+      contents: write  # Allows the script to create the release
       packages: write
 
     steps:
@@ -29,15 +28,12 @@ jobs:
 
     - name: Build EXE with PyInstaller
       run: |
-        # --noconsole: Hides the black CMD box
-        # --onefile: Bundles everything into one .exe
-        # --add-data: Ensures your Source files are included
-        pyinstaller --noconsole --onefile --add-data "Source;Source" Source/Main.py
+        # Added --paths "Source" so the .exe finds Database.py
+        pyinstaller --noconsole --onefile --paths "Source" --add-data "Source;Source" Source/Main.py
 
     - name: Create GitHub Release
       uses: softprops/action-gh-release@v2
       with:
-        # Using a wildcard helps if the file name varies slightly
         files: dist/*.exe 
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
