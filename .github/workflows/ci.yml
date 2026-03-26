@@ -29,4 +29,5 @@ jobs:
       env:
         PYTHONPATH: ${{ github.workspace }}/Source
       run: |
-        python -m pytest tests/test_database.py
+        # Changed 'tests' to 'Tests' to match your folder
+        python -m pytest Tests/test_database.py
