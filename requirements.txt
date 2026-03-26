@@ -1,4 +1,4 @@
-customtkinter
-pandas
-tkcalendar
-pytest
+customtkinter==5.2.2
+tkcalendar==1.6.1
+pytest==8.0.0
+pyinstaller==6.4.0
