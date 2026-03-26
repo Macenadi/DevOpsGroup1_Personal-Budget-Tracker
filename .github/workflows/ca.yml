@@ -33,6 +33,7 @@ jobs:
     - name: Create GitHub Release
       uses: softprops/action-gh-release@v2
       with:
-        files: dist/Main.exe
+        # Using a wildcard helps if the file name varies slightly
+        files: dist/*.exe 
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
