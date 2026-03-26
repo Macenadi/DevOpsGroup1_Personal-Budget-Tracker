@@ -7,7 +7,11 @@ on:
 
 jobs:
   build:
-    runs-on: windows-latest # Windows is required to build a .exe
+    runs-on: windows-latest
+    # ADD THESE THREE LINES:
+    permissions:
+      contents: write  # This allows the script to create the release
+      packages: write
 
     steps:
     - name: Checkout Code
